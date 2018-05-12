@@ -29,4 +29,7 @@ The Receiver Schematic can be found below. There is no image of the Arduino Uno,
 
 * The polarity of the DC motors is hard to determine until testing so trial and error by switching the connection polarities of your motors will be the best way to determine what is "forwards" and "backwards" for each wheel.
 * Although I call one a transmitter and the other a receiver, in reality **they are both acting as both transmitters and receivers**. The Flora does receive information from the RC car (besides Acknowledgement packets). When the car encounters and obstacle, it not only stops all motor functions, but it also transmits that information to the Flora glove, which in turn turns on the on-board Neopixel until the obstacle is gone.
-
+* Because of the minumum transmission role the RC car receiver plays, I set up interrupts in the Flora transmitter to simply detect when a message was ready to be read (instead of constantly polling), which made the transmitter more efficient.
+* 3 things were encoded simply by the transmitter and decoded by the receiver. First, the general direction (x = left right or y = forward backward). Second, the specific direction (if x, is it left or right. If y, is it forward or backward), and finally the order to honk was also encoded.
+* How and why was it encoded? To increase efficiency of the NRF+ chips, the packet transmission and receipt size was set to 
+ 2 bytes instead of the standard 32 bytes. In those two bytes, all 3 pieces of information had to be embedded, so I simply made use of an integer and the powers of 10 to clearly and safely separate all 3 pieces of information into 1 single number. Refer to both pieces of code to see exactly how.
