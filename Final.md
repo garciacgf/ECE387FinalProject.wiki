@@ -13,8 +13,7 @@ The Transmitter schematic can be found below. The small number of available pins
 * The Flex sensor used voltage division with a 10K Ohm resistor and with flex sensor voltage read by analog input to determine how bent it was.
 * The wireless communication chip used SPI communication. Although subtle and small, the Flora does support Hardware SPI in the subtle ICSP pins.
 * The Neopixel is onboard and included with the Flora, so no connections are necessary.
-![Transmitter Schematic](https://drive.google.com/file/d/1n3LaeELbMHAUKpRzf5I_0OMmrf-LaHGJ/view?usp=sharing)
-
+![Transmitter Schematic](ECE387FinalProject/Flora.png)
 
 The Receiver Schematic can be found below. There is no image of the Arduino Uno, because the Adafruit Motor Shield will sit on top of the Arduino and leaves access to all the pins.
 * The MotorShield uses I2C communication
