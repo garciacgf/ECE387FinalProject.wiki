@@ -22,8 +22,7 @@ The Receiver Schematic can be found below. There is no image of the Arduino Uno,
 * The MotorShield uses I2C communication
 * The wireless communication chip again uses SPI communication.
 * The ultrasonic sensor and the active buzzer simply make use of some digital pins
-![Receiver Schematic](https://drive.google.com/file/d/156jcorUwwyPVsLGHjNefgjfQdd57xTpi/view?usp=sharing)
-
+![Receiver Schematic](https://raw.githubusercontent.com/garciacgf/ECE387FinalProject/master/Receiver.png)
 
 
 ## Important Notes
