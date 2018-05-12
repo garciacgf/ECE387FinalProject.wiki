@@ -30,15 +30,3 @@ The Receiver Schematic can be found below. There is no image of the Arduino Uno,
 * The polarity of the DC motors is hard to determine until testing so trial and error switching the connection polarities of your motors will be the best way to determine what is "forwards" and "backwards" for each wheel.
 * Although I call one a transmitter and the other and receiver, in reality **they are both acting as both transmitters and receivers**. The Flora does receive information from the RC car (besides Acknowledgement packets). When the car encounters and obstacle, it not only stops all motor functions, but it also transmits that information to the Flora glove, which in turn turns on the on-board Neopixel until the obstacle is gone.
 
-
-
-
-
-
-
-
-Notes:
-Polarity of motors isnt assured or whatever
-MotorShield uses I2C communication
-They are both transceivers. Like they both do both
-
